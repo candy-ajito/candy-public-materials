@@ -1,1 +1,1 @@
-# candy-public-materials
+アジトちゃんねる／ai candy の動画で紹介した公開資料です
